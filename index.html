@@ -1,0 +1,20 @@
+﻿<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuoteCompare</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><b><i data-icon="logo"></i>QuoteCompare</b><span id="saved"></span></nav></header>
+<main>
+<section><div><h1>Quotation comparison</h1><p>Compare vendor prices and find the best deal.</p></div><button id="reset"><i data-icon="reset"></i>Reset comparison</button></section>
+<div id="cards"></div>
+<article>
+<section><h2>Vendor quotes</h2><button id="addVendor"><span>＋</span> Add vendor</button></section>
+<div class="scroll"><table id="quotes"></table></div>
+<footer><button id="addItem">＋ Add item</button></footer>
+</article>
+<p class="note">Manual totals override item sums. Clear a manual total to use the item sum again. All prices in INR.</p>
+<div id="status" role="status"></div>
+</main>
+<script src="app.js"></script>
+</html>
